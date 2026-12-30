@@ -17,9 +17,6 @@ jobs:
           java-version: '17'
           distribution: 'temurin'
 
-      - name: Настроить Android SDK
-        uses: android-actions/setup-android@v3
-
       - name: Настроить и запустить сборку Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
